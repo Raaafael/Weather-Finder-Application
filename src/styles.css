@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #05070a;
+  color: #00ff88;
+}
+
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.terminal {
+  width: 90%;
+  max-width: 450px;
+  background: #0b0f14;
+  border: 1px solid #00ff88;
+  padding: 20px;
+  box-shadow: 0 0 20px #00ff8850;
+}
+
+h1 {
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00ff88;
+}
+
+.input-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-line span {
+  color: #00ff88;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  background: black;
+  border: 1px solid #00ff88;
+  color: #00ff88;
+  outline: none;
+  font-family: monospace;
+}
+
+button {
+  padding: 8px 10px;
+  background: black;
+  border: 1px solid #00ff88;
+  color: #00ff88;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00ff88;
+  color: black;
+}
+
+.status {
+  margin-top: 15px;
+  color: #00ff88;
+}
+
+.error {
+  margin-top: 15px;
+  color: red;
+}
+
+.output {
+  margin-top: 20px;
+  border-top: 1px dashed #00ff88;
+  padding-top: 15px;
+}
+
+.output p {
+  margin: 5px 0;
+}
